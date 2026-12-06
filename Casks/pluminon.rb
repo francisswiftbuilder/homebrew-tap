@@ -1,6 +1,6 @@
 cask "pluminon" do
-  version "2.0.4"
-  sha256 "35a563dc98eec50e7325f391decfc14613dfe56a0e5d46263086ad37c260a7d2"
+  version "2.0.5"
+  sha256 "d710585dc9abec8f0dcace5212ed0d19155de056f8fd448f31117f3f01307577"
 
   url "https://github.com/francisswiftbuilder/pluminon/releases/download/v#{version}/Pluminon-#{version}.dmg"
   name "PLUMINON"
